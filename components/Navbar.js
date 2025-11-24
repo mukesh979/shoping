@@ -6,11 +6,11 @@ import { AiFillCloseCircle, AiFillMinusCircle, AiFillPlusCircle, AiOutlineShoppi
 import { MdAccountCircle } from 'react-icons/md';
 
 
-const Navbar = ({Logout, user, cart, addtoCart, removeFromCart, clearCart, subTotal }) => {
-const[dropdown, setDropdown] = useState(false)
-const toogleDropdown = () =>{
-  
-}
+const Navbar = ({ Logout, user, cart, addtoCart, removeFromCart, clearCart, subTotal }) => {
+  const [dropdown, setDropdown] = useState(false)
+  const toogleDropdown = () => {
+
+  }
   const toogleCart = () => {
     if (ref.current.classList.contains('translate-x-full')) {
       ref.current.classList.remove('translate-x-full')
@@ -32,32 +32,32 @@ const toogleDropdown = () =>{
         <ul className='flex items-center space-x-6 font-bold md:text-md'>
           <Link href={'/tshirts'}><li className='hover:text-pink-600'>Tshirts</li></Link>
           <Link href={'/hoodies'}><li className='hover:text-pink-600'>Hoodies</li></Link>
-          <Link href={'/mugs'}><li className='hover:text-pink-600'>Mugs</li></Link>
-          <Link href={'/stickers'}><li className='hover:text-pink-600'>Stickers</li></Link>
+          {/* <Link href={'/mugs'}><li className='hover:text-pink-600'>Mugs</li></Link> */}
+          {/* <Link href={'/stickers'}><li className='hover:text-pink-600'>Stickers</li></Link> */}
           {/* <Link href={'/'}><li>Tshirts</li></Link> */}
         </ul>
       </div>
       <div className="cursor-pointer absolute right-7 top-25 mx-5">
-      <a onMouseOver={()=>setDropdown(true)} onMouseLeave={()=>setDropdown(false)}>{dropdown && 
-      <div onMouseOver={toogleDropdown} onMouseLeave={toogleDropdown} className='absolute right-8 bg-pink-300 top-5 rounded-md px-5 w-40'>
-        <ul>
-         <a href='/myaccount'> <li className='py-1 hover:text-pink-700  text-sm'>My Account</li></a>
-          <a href='/orders'><li className='py-1 hover:text-pink-700  text-sm'>Orders</li></a>
-          <li onClick={Logout} className='py-1 hover:text-pink-700  text-sm'>Logout</li>
-        </ul>
-      </div>}
-      {user.value && <MdAccountCircle  className='text-2xl mx-2 md:text-2xl ' />}</a>
+        <a onMouseOver={() => setDropdown(true)} onMouseLeave={() => setDropdown(false)}>{dropdown &&
+          <div onMouseOver={toogleDropdown} onMouseLeave={toogleDropdown} className='absolute right-8 bg-pink-300 top-5 rounded-md px-5 w-40'>
+            <ul>
+              <a href='/myaccount'> <li className='py-1 hover:text-pink-700  text-sm'>My Account</li></a>
+              <a href='/orders'><li className='py-1 hover:text-pink-700  text-sm'>Orders</li></a>
+              <li onClick={Logout} className='py-1 hover:text-pink-700  text-sm'>Logout</li>
+            </ul>
+          </div>}
+          {user.value && <MdAccountCircle className='text-2xl mx-2 md:text-2xl ' />}</a>
       </div>
-      {!user.value && <div className='cursor-pointer absolute right-10 top-25 mx-10'>
-      <a href={'/login'}  >
+      {/* {!user.value && <div className='cursor-pointer absolute right-10 top-25 mx-10'>
+        <a href={'/login'}  >
           <button className='bg-pink-600 px-2 py-1 rounded-md text-sm text-white' >login</button>
         </a>
-      </div>}
-      <div onClick={toogleCart} className="cursor-pointer cart absolute right-0 top-25 mx-5">
+      </div>} */}
+      {/* <div onClick={toogleCart} className="cursor-pointer cart absolute right-0 top-25 mx-5">
         <AiOutlineShoppingCart className='text-2xl' />
-      </div>
-      
-      <div ref={ref} className={`w-72 h-[100vh] sidecart overflow-y-scroll absolute  top-0 right-0 bg-pink-100 px-8 py-10 transform transition-transform ${Object.keys(cart).length !== 0 ? 'translate-x-0' : 'translate-x-full'} `} >
+      </div> */}
+
+      {/* <div ref={ref} className={`w-72 h-[100vh] sidecart overflow-y-scroll absolute  top-0 right-0 bg-pink-100 px-8 py-10 transform transition-transform ${Object.keys(cart).length !== 0 ? 'translate-x-0' : 'translate-x-full'} `} >
         <h2 className='font-bold text-xl text-center'>Shopping Cart</h2>
         <span onClick={toogleCart} className="absolute top-5 right-2 cursor-pointertext-2xl text-pink-500"><AiFillCloseCircle /></span>
         <ol className='list-decimal font-semibold'>
@@ -76,7 +76,16 @@ const toogleDropdown = () =>{
         <button className="bg-pink-500 hover:bg-pink-700 text-white font-bold py-2 px-3 rounded-full focus:outline-none focus:shadow-outline disabled:bg-pink-400 disabled:cursor-not-allowed"><a href="/checkout">Check out</a></button>
         <button onClick={clearCart} className="bg-pink-500 hover:bg-pink-700 text-white font-bold py-2 px-3 rounded-full focus:outline-none focus:shadow-outline disabled:bg-pink-400 disabled:cursor-not-allowed">Clear Cart</button>
 
-      </div>
+      </div> */}
+      {/* <div ref={ref} className={`w-72 h-[100vh] sidecart overflow-y-scroll absolute  top-0 right-0 bg-pink-100 px-8 py-10 transform transition-transform ${Object.keys(cart).length !== 0 ? 'translate-x-0' : 'translate-x-full'} `} >
+        <h2 className='font-bold text-xl text-center'>Shopping Cart</h2>
+        <span onClick={toogleCart} className="absolute top-5 right-2 cursor-pointertext-2xl text-pink-500"><AiFillCloseCircle /></span>
+        <ol className='list-decimal font-semibold'>
+          <div className='my-4 font-semibold'>Your cart is empty!</div>
+
+        </ol>
+
+      </div> */}
     </div>
   )
 

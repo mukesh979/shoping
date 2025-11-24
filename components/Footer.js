@@ -28,15 +28,15 @@ const Footer = () => {
           <li>
             <a href={'/hoodies'} className="text-gray-600 hover:text-gray-800">Hoodies</a>
           </li>
-          <li>
+          {/* <li>
             <a href={'/stickers'} className="text-gray-600 hover:text-gray-800">Stickers</a>
           </li>
           <li>
             <a href={'/mugs'} className="text-gray-600 hover:text-gray-800">Mugs</a>
-          </li>
+          </li> */}
         </nav>
       </div>
-      <div className="lg:w-1/4 md:w-1/2 w-full px-4">
+      {/* <div className="lg:w-1/4 md:w-1/2 w-full px-4">
         <h2 className="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">CATEGORIES</h2>
         <nav className="list-none mb-10">
           <li>
@@ -52,8 +52,8 @@ const Footer = () => {
             <a className="text-gray-600 hover:text-gray-800">Fourth Link</a>
           </li>
         </nav>
-      </div>
-      <div className="lg:w-1/4 md:w-1/2 w-full px-4">
+      </div> */}
+      {/* <div className="lg:w-1/4 md:w-1/2 w-full px-4">
         <h2 className="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">CATEGORIES</h2>
         <nav className="list-none mb-10">
           <li>
@@ -69,8 +69,8 @@ const Footer = () => {
             <a className="text-gray-600 hover:text-gray-800">Fourth Link</a>
           </li>
         </nav>
-      </div>
-      <div className="lg:w-1/4 md:w-1/2 w-full px-4">
+      </div> */}
+      {/* <div className="lg:w-1/4 md:w-1/2 w-full px-4">
         <h2 className="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">CATEGORIES</h2>
         <nav className="list-none mb-10">
           <li>
@@ -86,7 +86,7 @@ const Footer = () => {
             <a className="text-gray-600 hover:text-gray-800">Fourth Link</a>
           </li>
         </nav>
-      </div>
+      </div> */}
     </div>
   </div>
   <div className="bg-gray-100">
